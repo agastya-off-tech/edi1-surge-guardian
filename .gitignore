@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+data/DrDoS_*.csv
+data/UDPLag.csv
+data/Syn.csv
+data/TFTP.csv
+data/traffic_log.csv
+*.db
